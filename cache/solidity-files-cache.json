@@ -1,0 +1,45 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Admin\\Downloads\\hardhat_warrior_cleric\\contracts\\Game.sol": {
+      "lastModificationDate": 1765520100504,
+      "contentHash": "a14ab2c3041de41f93d2e25789fd41a6",
+      "sourceName": "contracts/Game.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "Cleric",
+        "GameCharacter",
+        "GameManager",
+        "IAttackable",
+        "IHealable",
+        "Warrior"
+      ]
+    }
+  }
+}

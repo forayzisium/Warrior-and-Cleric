@@ -1,0 +1,14 @@
+{
+  "name": "onchain-game",
+  "version": "1.0.0",
+  "description": "On-chain Warrior & Cleric demo (Hardhat project)",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "hardhat": "^2.12.7",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0"
+  }
+}
